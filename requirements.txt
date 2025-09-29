@@ -1,0 +1,6 @@
+streamlit
+sqlalchemy
+openai
+python-dotenv
+plotly
+pyodbc
